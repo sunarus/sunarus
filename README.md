@@ -2,6 +2,8 @@
 
 **Bot maker · Privacy enthusiast · Cat meme & NFT creator**
 
+💼 Public wallet: `0xbb7ae3f19aafe374eecedec0d65611d445921826`
+
 ## What I build
 
 - **[DMI-Core](https://github.com/sunarus/DMI-Core)** — DMI Core AI, the shared core behind my Telegram bots & mini-apps
