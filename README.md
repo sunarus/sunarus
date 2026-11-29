@@ -1,10 +1,25 @@
-- 👋 Hi, I’m @sunarus
-- 👀 I’m interested in privacy and bot maker
-- 🌱 I’m currently learning bot builder, linux, love, meme, etc
-- 💞️ I’m looking to collaborate here
-- 📫 Reach me on github, facebook, etc
-- 😄 Pronouns: gm
-- ⚡ Fun fact: spinningcat fam
+# Hi, I'm Sunarto 👋
+
+**Bot maker · Privacy enthusiast · Cat meme & NFT creator**
+
+## What I build
+
+- **[DMI-Core](https://github.com/sunarus/DMI-Core)** — DMI Core AI, the shared core behind my Telegram bots & mini-apps
+- **[nft-mint-alert-bot](https://github.com/sunarus/nft-mint-alert-bot)** — Telegram alerts for NFT free mints, FCFS & airdrop claims
+- **[telegram-mini-apps](https://github.com/sunarus/telegram-mini-apps)** — Telegram Mini App templates (wallet-check, counter, meme viewer)
+- **[cat-meme-nft-creator](https://github.com/sunarus/cat-meme-nft-creator)** — cat meme generator & NFT collection builder
+- **[Github](https://github.com/sunarus/Github)** — GitHub automation tools (repo backup, star tracker, Actions workflows)
+- **[Linux](https://github.com/sunarus/Linux)** — VPS setup & hardening scripts for running bots
+
+## Currently
+
+- 🌱 Learning: bot building, Linux, and mini-apps
+- 💞️ Open to collaborate on bots, mini-apps & NFT tools
+
+## Fun fact
+
+- 😄 Spinningcat fam 🐱
+- 📫 Find me on GitHub & Facebook
 
 <!---
 sunarus/sunarus is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
