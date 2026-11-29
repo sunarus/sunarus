@@ -14,6 +14,7 @@
 - **[Linux](https://github.com/sunarus/Linux)** — VPS setup & hardening scripts for running bots
 - **[warehouse-logistics](https://github.com/sunarus/warehouse-logistics)** — Warehouse logistics system (inventory, locations, stock in/out, reports)
 - **[mining-contractor-logistics](https://github.com/sunarus/mining-contractor-logistics)** — Mining contractor logistics (heavy equipment fleet, spare parts, fuel, maintenance, work orders)
+- **[distributor-material-sparepart-logistics](https://github.com/sunarus/distributor-material-sparepart-logistics)** — Distributor logistics for building materials & spare parts (catalog, suppliers, customers, multi-warehouse stock, orders, deliveries, receivables)
 
 ## Currently
 
