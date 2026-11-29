@@ -13,6 +13,7 @@
 - **[Github](https://github.com/sunarus/Github)** — GitHub automation tools (repo backup, star tracker, Actions workflows)
 - **[Linux](https://github.com/sunarus/Linux)** — VPS setup & hardening scripts for running bots
 - **[warehouse-logistics](https://github.com/sunarus/warehouse-logistics)** — Warehouse logistics system (inventory, locations, stock in/out, reports)
+- **[mining-contractor-logistics](https://github.com/sunarus/mining-contractor-logistics)** — Mining contractor logistics (heavy equipment fleet, spare parts, fuel, maintenance, work orders)
 
 ## Currently
 
