@@ -1,6 +1,6 @@
 # Hi, I'm Sunarto 👋
 
-**Bot maker · Privacy enthusiast · Cat meme & NFT creator**
+**Bot maker · Logistician · Privacy enthusiast · Cat meme & NFT creator**
 
 💼 Public wallet: `0xbb7ae3f19aafe374eecedec0d65611d445921826`
 
@@ -12,6 +12,7 @@
 - **[cat-meme-nft-creator](https://github.com/sunarus/cat-meme-nft-creator)** — cat meme generator & NFT collection builder
 - **[Github](https://github.com/sunarus/Github)** — GitHub automation tools (repo backup, star tracker, Actions workflows)
 - **[Linux](https://github.com/sunarus/Linux)** — VPS setup & hardening scripts for running bots
+- **[warehouse-logistics](https://github.com/sunarus/warehouse-logistics)** — Warehouse logistics system (inventory, locations, stock in/out, reports)
 
 ## Currently
 
