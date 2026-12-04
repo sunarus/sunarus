@@ -6,7 +6,7 @@
 
 ## What I build
 
-- **[DMI-Core](https://github.com/sunarus/DMI-Core)** — DMI Core AI, the shared core behind my Telegram bots & mini-apps
+- **[DMI-Core](https://github.com/sunarus/DMI-Core)** — DMI Core, the shared core behind my Telegram bots & mini-apps
 - **[nft-mint-alert-bot](https://github.com/sunarus/nft-mint-alert-bot)** — Telegram alerts for NFT free mints, FCFS & airdrop claims
 - **[telegram-mini-apps](https://github.com/sunarus/telegram-mini-apps)** — Telegram Mini App templates (wallet-check, counter, meme viewer)
 - **[cat-meme-nft-creator](https://github.com/sunarus/cat-meme-nft-creator)** — cat meme generator & NFT collection builder
