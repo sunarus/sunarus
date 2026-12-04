@@ -6,12 +6,14 @@
 
 ## What I build
 
-- **[DMI-Core](https://github.com/sunarus/DMI-Core)** — DMI Core, the shared core behind my Telegram bots & mini-apps
+- **[DMI-Core](https://github.com/sunarus/DMI-Core)** — DMI Core AI, the shared core behind my Telegram bots & mini-apps
 - **[nft-mint-alert-bot](https://github.com/sunarus/nft-mint-alert-bot)** — Telegram alerts for NFT free mints, FCFS & airdrop claims
 - **[telegram-mini-apps](https://github.com/sunarus/telegram-mini-apps)** — Telegram Mini App templates (wallet-check, counter, meme viewer)
 - **[cat-meme-nft-creator](https://github.com/sunarus/cat-meme-nft-creator)** — cat meme generator & NFT collection builder
 - **[Github](https://github.com/sunarus/Github)** — GitHub automation tools (repo backup, star tracker, Actions workflows)
 - **[Linux](https://github.com/sunarus/Linux)** — VPS setup & hardening scripts for running bots
+- **[bug-bounty-skills](https://github.com/sunarus/bug-bounty-skills)** — 12 skills for working bug bounties end to end: smart-contract (Immunefi), web, recon, validation & reporting
+- **[trading-skills](https://github.com/sunarus/trading-skills)** — 14 trading skills, one task one tool: live market data, forecasts, backtests & paper trading
 - **[warehouse-logistics](https://github.com/sunarus/warehouse-logistics)** — Warehouse logistics system (inventory, locations, stock in/out, reports)
 - **[mining-contractor-logistics](https://github.com/sunarus/mining-contractor-logistics)** — Mining contractor logistics (heavy equipment fleet, spare parts, fuel, maintenance, work orders)
 - **[distributor-material-sparepart-logistics](https://github.com/sunarus/distributor-material-sparepart-logistics)** — Distributor logistics for building materials & spare parts (catalog, suppliers, customers, multi-warehouse stock, orders, deliveries, receivables)
