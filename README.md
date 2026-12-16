@@ -1,4 +1,4 @@
-# Hi, I'm Sunarto 👋
+# Hi, I'm Sunarus 👋
 
 **Bot maker · Logistician · Privacy enthusiast · Cat meme & NFT creator**
 
