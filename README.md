@@ -1,4 +1,4 @@
-# Hi, I'm zeronom Sunarus 👋
+# Hi, I'm Zeronom Sunarus 👋
 
 **Bot maker · Logistician · Privacy enthusiast · Cat meme & NFT creator**
 
